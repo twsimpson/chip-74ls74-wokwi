@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "name": "Wokwi",
+            "includePath": [
+                "${workspaceFolder}/src/**"
+            ],
+            "defines": [],
+            "compilerPath": "/opt/wasi-sdk/bin/clang",
+            "cStandard": "gnu23",
+            "cppStandard": "gnu++23",
+            "intelliSenseMode": "linux-clang-x86",
+            "compilerArgs": [
+                "-m32",
+                "--target=wasm32-unknown-wasip1",
+                "--sysroot",
+                "/opt/wasi-sdk/share/wasi-sysroot"
+            ]
+        }
+    ],
+    "version": 4
+}

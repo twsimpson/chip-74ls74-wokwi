@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "name": "74LS74",
+  "author": "twsimpson",
+  "license": "MIT",
+  "docs": "https://github.com/twsimpson/chip-74ls74-wokwi/blob/main/docs/README.md",
+  "pins": [
+    "CLR1",
+    "D1",
+    "CLK1",
+    "PR1",
+    "Q1",
+    "NQ1",
+    "GND",
+    "NQ2",
+    "Q2",
+    "PR2",
+    "CLK2",
+    "D2",
+    "CLR2",
+    "VCC"
+  ]
+}

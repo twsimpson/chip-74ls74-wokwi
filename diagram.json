@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "author": "twsimpson",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-pi-pico", "id": "pico", "top": 0, "left": 0, "attrs": {} },
+    { "type": "chip-74ls74", "id": "chip1", "top": 220, "left": -15, "attrs": {} }
+  ],
+  "connections": [
+    [ "pico:3V3", "chip1:VCC", "red", [ "h91.2", "v179.25" ] ],
+    [ "pico:GP21", "chip1:CLR2", "green", [ "h81.6", "v102.45" ] ],
+    [ "pico:GP20", "chip1:D2", "green", [ "h72", "v102.45" ] ],
+    [ "pico:GP19", "chip1:CLK2", "green", [ "h62.4", "v92.85" ] ],
+    [ "pico:GP18", "chip1:PR2", "green", [ "h52.8", "v92.85" ] ],
+    [ "pico:GP17", "chip1:Q2", "green", [ "h43.2", "v92.85" ] ],
+    [ "chip1:NQ2", "pico:GP16", "green", [ "h12.21", "v-88.83" ] ],
+    [ "pico:GP15", "chip1:CLR1", "green", [ "h-25.2", "v35.25" ] ],
+    [ "pico:GP14", "chip1:D1", "green", [ "h-34.8", "v44.85" ] ],
+    [ "pico:GP13", "chip1:CLK1", "green", [ "h-44.4", "v83.25" ] ],
+    [ "pico:GP12", "chip1:PR1", "green", [ "h-54", "v92.85" ] ],
+    [ "pico:GP11", "chip1:Q1", "green", [ "h-63.6", "v112.05" ] ],
+    [ "pico:GP10", "chip1:NQ1", "green", [ "h-73.2", "v131.25" ] ],
+    [ "pico:GND.3", "chip1:GND", "black", [ "h-82.8", "v150.45" ] ]
+  ],
+  "dependencies": {}
+}
